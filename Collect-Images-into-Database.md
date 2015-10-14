@@ -4,10 +4,6 @@ Since 1.4.4b01, pybingwallpaper supports saving images and their descriptions in
 
 To activate this feature, please upgrade your application to 1.4.4 or higher versions.
 
-[Global (Dropbox)](https://www.dropbox.com/s/sq9bhzu4x1mg71y/pybingwp-1-4-4b01.exe)
-
-[Mirror in China (Baidu Pan)](http://pan.baidu.com/s/1mgqMvUC)
-
 ### Configuration ###
 Please edit your configuration and add (if not exists) or change following section:
 
@@ -39,4 +35,4 @@ To view/export downloaded wallpapers, click `Image Editor` button at the bottom 
 
 
 ### Best Practices ###
-* The database file would be huge (in my Windows, ~36MB with 60 images at 1920x1200 resolution) after storing lots of images in it. Consider creating new files by assign new file with `database_file` periodically (monthly, yearly, etc.). 
+* The database file would be huge (in my Windows, ~36MB with 60 images at 1920x1200 resolution) after storing lots of images in it. To limit file size of a single database file for better performance, consider assigning new file name to `database_file` field periodically (monthly, yearly, etc.). 
