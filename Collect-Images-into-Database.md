@@ -39,4 +39,4 @@ To view/export downloaded wallpapers, click `Image Editor` button at the bottom 
 
 
 ### Best Practices ###
-* The database file would be huge after storing lots of images in it. Consider creating new files by assign new file with `database_file` periodically (monthly, yearly, etc.). 
+* The database file would be huge (in my Windows, ~36MB with 60 images at 1920x1200 resolution) after storing lots of images in it. Consider creating new files by assign new file with `database_file` periodically (monthly, yearly, etc.). 
